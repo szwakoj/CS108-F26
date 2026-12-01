@@ -62,6 +62,9 @@ nav:
     - Arrays: lessons/4_arrays.md
     - Strings: lessons/5_strings.md
     - Pointers: lessons/6_pointers.md
+    - Structs: lessons/7_structs.md
+    - File IO: lessons/8_files.md
+    - Header Files: lessons/9_headers.md
   - Labs:
     - C Compilation: labs/c_compilation.md
   - Homework:
@@ -71,6 +74,7 @@ nav:
     - Homework 1: homework/1_conditional.md
     - Homework 2: homework/2_print_menu.md
     - Homework 3: homework/3_strings.md
+    - Homework 4: homework/4_pet.md
   - Study Guides:
     - Study Guide 1: study_guides/1_study_guide.md
     - Study Guide 2: study_guides/2_study_guide.md

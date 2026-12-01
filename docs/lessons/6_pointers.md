@@ -25,7 +25,7 @@ As you can see if we want negative numbers the maximum number we can represent g
 
 - 0-255 = 256 values; 
 - -128 - 0 = 128 values, 1 - 128 = 127 values = 256 total values, but there is also -0 which is overrided to be -128
-- 
+
 More on this later, but as you can see there is a limit on the number of values that can be represented using a set number of memory locations. 
 
 In C, the smallest unit used to represent most common data types is the byte (8 bits). You may recall seeing the memory sizes in The Basics of C when looking at the basics data types: 
