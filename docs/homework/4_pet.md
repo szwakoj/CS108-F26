@@ -1,6 +1,6 @@
 # Homework 4: Virtual Pet (Pointers, File I/O, and Structs)
 
-## Due MM/DD/26
+## Due 12/17/26
 
 ## Description:
 
