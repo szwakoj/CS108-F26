@@ -113,7 +113,6 @@ Enter F, P, S, or Q (uppercase only):
 
 - Fullness, happiness, and energy must never go above 100 or below 0.
 - Any other input prints `Invalid choice`, changes nothing, and shows the menu again.
-- Use `fgets()` to read the user's input.
 
 **Grading criteria:** Does each action change the correct stats? Do the stats stay between 0 and 100?
 
